@@ -1,0 +1,6 @@
+{
+  "name": "Tiger Event Management",
+  "description": "Your premium destination for bespoke event decorations, floral designs, stage setup, and bridal makeup services in Bangalore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

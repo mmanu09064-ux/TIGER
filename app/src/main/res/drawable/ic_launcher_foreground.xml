@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Golden Luxury Outer Crest Ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0"
+        android:strokeWidth="2.5"
+        android:strokeColor="#D4AF37" />
+
+    <!-- Imperial Crown Graphic -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M38,62 L42,44 L50,52 L54,40 L58,52 L66,44 L70,62 Z" />
+
+    <!-- Tiny decorative diamonds on base of crown -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M44,59 L46,57 L44,55 L42,57 Z M54,59 L56,57 L54,55 L52,57 Z M64,59 L66,57 L64,55 L62,57 Z" />
+
+    <!-- Base band of the crown -->
+    <path
+        android:fillColor="#C5A02B"
+        android:pathData="M37,62 L71,62 L71,64 L37,64 Z" />
+
+    <!-- A shiny star above the crown -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 L56,34 L60,34 L57,37 L58,41 L54,39 L50,41 L51,37 L48,34 L52,34 Z" />
+</vector>
